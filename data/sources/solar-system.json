@@ -1,0 +1,823 @@
+{
+ "stars": [
+  {
+   "absoluteMagnitude": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "MV",
+     "quantity": 4.85
+    }
+   },
+   "identifiers": {
+    "properName": "Sol"
+   },
+   "properName": "Sol",
+   "type": "STAR",
+   "primaryId": 1,
+   "nearbyObjectIDs": [
+    1
+   ],
+   "rightAscensionRadians": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "RADIAN",
+     "quantity": 0
+    }
+   },
+   "parsedStellarClassification": {
+    "mainClass": "G"
+   },
+   "cartesianCoordsInLys": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "temperatureEstimate": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "K",
+     "quantity": 5756.588112693915
+    }
+   },
+   "solDistance": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 0
+    }
+   },
+   "links": {
+    "wikipedia": "http://en.wikipedia.org/wiki/Sol"
+   },
+   "radius": {
+    "source": "INFERRED",
+    "value": {
+     "unit": "LY",
+     "quantity": 7.410385869928919e-08
+    }
+   },
+   "declinationRadians": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "RADIAN",
+     "quantity": 0
+    }
+   },
+   "rawStellarClassification": "G2V"
+  }
+ ],
+ "planets": [
+  {
+   "starId": 1,
+   "inclination": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 1.85
+    }
+   },
+   "orbitalPeriodDays": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DAY",
+     "quantity": 686.971
+    }
+   },
+   "longAscendingNode": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 49.558
+    }
+   },
+   "semiMinorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 2.398786611036463e-05
+    }
+   },
+   "properName": "Mars",
+   "eccentricity": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "NONE",
+     "quantity": 0.0934
+    }
+   },
+   "type": "PLANET",
+   "primaryId": 119751,
+   "axialTilt": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 25.19
+    }
+   },
+   "semiMajorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 2.4093185478e-05
+    }
+   },
+   "name": {
+    "commonName": "Mars",
+    "starName": "Sol"
+   },
+   "radiusLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 3.582704327e-10
+    }
+   },
+   "densityGcc": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "G_PER_CC",
+     "quantity": 3.9335
+    }
+   },
+   "radius": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 3.582704327e-10
+    }
+   },
+   "massKg": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "KG",
+     "quantity": 6.4171e+23
+    }
+   },
+   "argumentPeriapsis": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 286.502
+    }
+   }
+  },
+  {
+   "starId": 1,
+   "inclination": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 1.767975
+    }
+   },
+   "orbitalPeriodDays": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DAY",
+     "quantity": 60182
+    }
+   },
+   "longAscendingNode": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 131.784
+    }
+   },
+   "semiMinorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 0.00047609943068433873
+    }
+   },
+   "properName": "Neptune",
+   "eccentricity": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "NONE",
+     "quantity": 0.009456
+    }
+   },
+   "type": "PLANET",
+   "primaryId": 119755,
+   "axialTilt": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 28.32
+    }
+   },
+   "semiMajorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 0.00047612071755
+    }
+   },
+   "name": {
+    "commonName": "Neptune",
+    "starName": "Sol"
+   },
+   "radiusLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 2.6025475e-09
+    }
+   },
+   "densityGcc": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "G_PER_CC",
+     "quantity": 1.638
+    }
+   },
+   "radius": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 2.6025475e-09
+    }
+   },
+   "massKg": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "KG",
+     "quantity": 1.0243e+26
+    }
+   },
+   "argumentPeriapsis": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 276.336
+    }
+   }
+  },
+  {
+   "starId": 1,
+   "inclination": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 0
+    }
+   },
+   "orbitalPeriodDays": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DAY",
+     "quantity": 365.256363
+    }
+   },
+   "longAscendingNode": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 0
+    }
+   },
+   "semiMinorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 1.580979267008597e-05
+    }
+   },
+   "properName": "Earth",
+   "eccentricity": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "NONE",
+     "quantity": 0.0167086
+    }
+   },
+   "type": "PLANET",
+   "primaryId": 119748,
+   "axialTilt": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 23.4392811
+    }
+   },
+   "semiMajorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 1.5812e-05
+    }
+   },
+   "name": {
+    "commonName": "Earth",
+    "starName": "Sol"
+   },
+   "radiusLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 6.7341e-10
+    }
+   },
+   "densityGcc": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "G_PER_CC",
+     "quantity": 5.514
+    }
+   },
+   "radius": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 6.7341e-10
+    }
+   },
+   "massKg": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "KG",
+     "quantity": 5.97237e+24
+    }
+   },
+   "argumentPeriapsis": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 0
+    }
+   }
+  },
+  {
+   "starId": 1,
+   "inclination": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 1.303
+    }
+   },
+   "orbitalPeriodDays": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DAY",
+     "quantity": 4332.59
+    }
+   },
+   "longAscendingNode": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 100.464
+    }
+   },
+   "semiMinorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 8.216934684692296e-05
+    }
+   },
+   "properName": "Jupiter",
+   "eccentricity": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "NONE",
+     "quantity": 0.048498
+    }
+   },
+   "type": "PLANET",
+   "primaryId": 119752,
+   "axialTilt": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 3.13
+    }
+   },
+   "semiMajorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 8.22661511e-05
+    }
+   },
+   "name": {
+    "commonName": "Jupiter",
+    "starName": "Sol"
+   },
+   "radiusLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 7.3895985e-09
+    }
+   },
+   "densityGcc": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "G_PER_CC",
+     "quantity": 1.326
+    }
+   },
+   "radius": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 7.3895985e-09
+    }
+   },
+   "massKg": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "KG",
+     "quantity": 1.8986e+27
+    }
+   },
+   "argumentPeriapsis": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 273.867
+    }
+   }
+  },
+  {
+   "starId": 1,
+   "inclination": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 3.39458
+    }
+   },
+   "orbitalPeriodDays": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DAY",
+     "quantity": 224.701
+    }
+   },
+   "longAscendingNode": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 76.68
+    }
+   },
+   "semiMinorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 1.1437337732916575e-05
+    }
+   },
+   "properName": "Venus",
+   "eccentricity": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "NONE",
+     "quantity": 0.006772
+    }
+   },
+   "type": "PLANET",
+   "primaryId": 119750,
+   "axialTilt": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 2.64
+    }
+   },
+   "semiMajorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 1.14376e-05
+    }
+   },
+   "name": {
+    "commonName": "Venus",
+    "starName": "Sol"
+   },
+   "radiusLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 6.39675765e-10
+    }
+   },
+   "densityGcc": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "G_PER_CC",
+     "quantity": 5.243
+    }
+   },
+   "radius": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 6.39675765e-10
+    }
+   },
+   "massKg": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "KG",
+     "quantity": 4.8675e+24
+    }
+   },
+   "argumentPeriapsis": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 54.884
+    }
+   }
+  },
+  {
+   "starId": 1,
+   "inclination": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 7.005
+    }
+   },
+   "orbitalPeriodDays": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DAY",
+     "quantity": 87.969
+    }
+   },
+   "longAscendingNode": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 48.331
+    }
+   },
+   "semiMinorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 5.990182296075635e-06
+    }
+   },
+   "properName": "Mercury",
+   "eccentricity": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "NONE",
+     "quantity": 0.20563
+    }
+   },
+   "type": "PLANET",
+   "primaryId": 119749,
+   "axialTilt": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 0.034
+    }
+   },
+   "semiMajorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 6.120989e-06
+    }
+   },
+   "name": {
+    "commonName": "Mercury",
+    "starName": "Sol"
+   },
+   "radiusLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 2.5787e-10
+    }
+   },
+   "densityGcc": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "G_PER_CC",
+     "quantity": 5.427
+    }
+   },
+   "radius": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 2.5787e-10
+    }
+   },
+   "massKg": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "KG",
+     "quantity": 3.3011e+23
+    }
+   },
+   "argumentPeriapsis": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 29.124
+    }
+   }
+  },
+  {
+   "starId": 1,
+   "inclination": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 2.48524
+    }
+   },
+   "orbitalPeriodDays": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DAY",
+     "quantity": 10759.22
+    }
+   },
+   "longAscendingNode": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 113.665
+    }
+   },
+   "semiMinorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 0.0001508537768190937
+    }
+   },
+   "properName": "Saturn",
+   "eccentricity": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "NONE",
+     "quantity": 0.05555
+    }
+   },
+   "type": "PLANET",
+   "primaryId": 119753,
+   "axialTilt": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 26.73
+    }
+   },
+   "semiMajorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 0.00015108706936
+    }
+   },
+   "name": {
+    "commonName": "Saturn",
+    "starName": "Sol"
+   },
+   "radiusLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 6.1551273e-09
+    }
+   },
+   "densityGcc": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "G_PER_CC",
+     "quantity": 0.687
+    }
+   },
+   "radius": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 6.1551273e-09
+    }
+   },
+   "massKg": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "KG",
+     "quantity": 5.6836e+26
+    }
+   },
+   "argumentPeriapsis": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 339.392
+    }
+   }
+  },
+  {
+   "starId": 1,
+   "inclination": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 0.773
+    }
+   },
+   "orbitalPeriodDays": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DAY",
+     "quantity": 30688.5
+    }
+   },
+   "longAscendingNode": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 74.006
+    }
+   },
+   "semiMinorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 0.0003035640515953841
+    }
+   },
+   "properName": "Uranus",
+   "eccentricity": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "NONE",
+     "quantity": 0.046381
+    }
+   },
+   "type": "PLANET",
+   "primaryId": 119754,
+   "axialTilt": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 97.77
+    }
+   },
+   "semiMajorAxisLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 0.0003038910924
+    }
+   },
+   "name": {
+    "commonName": "Uranus",
+    "starName": "Sol"
+   },
+   "radiusLys": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 2.6807655e-09
+    }
+   },
+   "densityGcc": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "G_PER_CC",
+     "quantity": 1.27
+    }
+   },
+   "radius": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "LY",
+     "quantity": 2.6807655e-09
+    }
+   },
+   "massKg": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "KG",
+     "quantity": 8.681e+25
+    }
+   },
+   "argumentPeriapsis": {
+    "source": "SUPPLIED",
+    "value": {
+     "unit": "DEGREE_GEOM",
+     "quantity": 96.998857
+    }
+   }
+  }
+ ]
+}
