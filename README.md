@@ -8,9 +8,15 @@ I am not an astronomer, so I can’t make any promises that anything I say or do
 
 The site is hosted here:
 
-http://uncharted.bpodgursky.com/
+https://uncharted.bpodgursky.com/
 
-![screenshot](https://github.com/bpodgursky/uncharted/blob/master/img/alpha2centauri.png)
+It is a static site: everything it serves is in `www/`. To run it locally:
+
+    python3 -m http.server -d www
+
+`deploy/deploy.sh` uploads it to S3 and CloudFront.
+
+![screenshot](img/alpha2centauri.png)
 
 ## Data sources ##
 
@@ -24,37 +30,37 @@ http://uncharted.bpodgursky.com/
 
 # Rendering #
 
-Star rendering borrows heavily from the Seed of Andromeda procedural star [rendering guide](https://www.seedofandromeda.com/blogs/51-procedural-star-rendering), trimmed down substantially so it can (attempt) to render in real-time.  The glsl shader is found [here](https://github.com/bpodgursky/uncharted/blob/master/src/main/www/com/bpodgursky/uncharted/www/resources/noise/noise-grainy-fragment.glsl).  There are some noise functions to try to make it look cool, but the important part is that temperature (estimated from BV index if present, and stellar class if not) is mapped to color.
+Star rendering borrows heavily from the Seed of Andromeda procedural star [rendering guide](https://www.seedofandromeda.com/blogs/51-procedural-star-rendering), trimmed down substantially so it can (attempt) to render in real-time.  The glsl shader is found [here](www/resources/noise/noise-grainy-fragment.glsl).  There are some noise functions to try to make it look cool, but the important part is that temperature (estimated from BV index, or from stellar class or brightness) is mapped to color.
 
 The main thing I’ve added over the SoA guide is that instead of varying a fixed star color using a noise function, I vary the temperature and then map that to color.  So the range of colors differs from our sun:
 
-![sun](https://github.com/bpodgursky/uncharted/blob/master/img/sol.png)
+![sun](img/sol.png)
 
 from hotter stars:
 
-![sirius](https://github.com/bpodgursky/uncharted/blob/master/img/sirius.png)
+![sirius](img/sirius.png)
 
-Exoplanet rendering is [extremely dumb](https://github.com/bpodgursky/uncharted/blob/master/src/main/www/com/bpodgursky/uncharted/www/js/PlanetBuilder.js#L6): if the exoplanet is > 10% the mass of Jupiter, it uses a fake vaguely gassy shader.  Otherwise it uses a fake vaguely rocky shader.  I’d love for this to be more realistic based on distance from parent star (so it can include temperature, etc).
+Exoplanet rendering is [extremely dumb](www/js/PlanetBuilder.js#L6): if the exoplanet is > 10% the mass of Jupiter, it uses a fake vaguely gassy shader.  Otherwise it uses a fake vaguely rocky shader.  I’d love for this to be more realistic based on distance from parent star (so it can include temperature, etc).
 
 Rocky: 
 
-![rocky](https://github.com/bpodgursky/uncharted/blob/master/img/rocky-planet.png)
+![rocky](img/rocky-planet.png)
 
 Gas:
 
-![gas](https://github.com/bpodgursky/uncharted/blob/master/img/gas-planet.png)
+![gas](img/gas-planet.png)
 
 ### Scale / Visibility ###
 
 Since stars are, in the grand scheme of things, very tiny, I needed additional rendering to make them visible at huge distances.  So the actual visible stars are not the stars themselves, but large transparent meshes with a similar color to the parent star:
 
-![visible](https://github.com/bpodgursky/uncharted/blob/master/img/visibile-mesh.png)
+![visible](img/visibile-mesh.png)
 
 This is a work in progress, since the visibility here only loosely correlates with the star’s real luminosity.  
 
 Planets are even smaller and harder to see, so they are marked by an a spoke from the sun to the planet’s location at perhelion:
 
-![uranus](https://github.com/bpodgursky/uncharted/blob/master/img/uranus-selected.png)
+![uranus](img/uranus-selected.png)
 
 # Controls #
 
@@ -62,7 +68,7 @@ Planets are even smaller and harder to see, so they are marked by an a spoke fro
 
 Controls are hopefully intuitive, with two modes, “orbit“ and “free look” (controlled in the upper left)
 
-![controls](https://github.com/bpodgursky/uncharted/blob/master/img/control-modes.png)
+![controls](img/control-modes.png)
 
 In both modes:
 - clicking on a star or planet changes the focus to that object (and zooms to it)
@@ -75,7 +81,7 @@ Orbit mode always maintains a slow orbit around the object in focus, and clickin
 
 Only a fraction of stars have known exoplanets, so the “Exoplanets” highlight marker adds highlight markers on any stars with known exoplanets.
 
-![highlights](https://github.com/bpodgursky/uncharted/blob/master/img/exoplanet-highlights.png)
+![highlights](img/exoplanet-highlights.png)
 
 ## Render Radius ##
 

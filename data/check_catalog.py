@@ -2,7 +2,7 @@
 """Checks star_catalog.json against the page's needs and well known facts."""
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-c = json.load(open(os.path.join(HERE, '../src/main/www/com/bpodgursky/uncharted/www/star_catalog.json'), encoding='utf-8'))
+c = json.load(open(os.path.join(HERE, '../www/star_catalog.json'), encoding='utf-8'))
 S, P = c['stars'], c['planets']
 by = {s['properName']: s for s in S}
 bad = []

@@ -4,7 +4,7 @@ set -e
 cd "$(dirname "$0")/.."
 export AWS_REGION=us-east-1 AWS_PAGER=""
 STACK=uncharted-site
-WWW=src/main/www/com/bpodgursky/uncharted/www
+WWW=www
 [ -n "$2" ] && PARAMS="--parameter-overrides Domain=$1 CertArn=$2"
 aws cloudformation deploy --stack-name $STACK --template-file deploy/site.yaml --no-fail-on-empty-changeset $PARAMS
 out() { aws cloudformation describe-stacks --stack-name $STACK --output text --query "Stacks[0].Outputs[?OutputKey=='$1'].OutputValue"; }

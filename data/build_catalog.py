@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Builds star_catalog.json from the source lists in data/sources and the HYG
-database in src/main/resources.  Needs only the Python standard library.
+"""Builds www/star_catalog.json from the source lists in data/sources.  Needs
+only the Python standard library.
 
     python3 data/build_catalog.py
 
@@ -12,8 +12,7 @@ import collections, csv, gzip, io, json, math, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'sources')
-RES = os.path.join(HERE, '../src/main/resources/com/bpodgursky/uncharted/datasets')
-WWW = os.path.join(HERE, '../src/main/www/com/bpodgursky/uncharted/www')
+WWW = os.path.join(HERE, '../www')
 
 MAX_LYS = 75.0
 NEARBY_LYS = .65
@@ -33,8 +32,8 @@ NICKNAMES = {'WISE J104915.57-531906.1': 'Luhman 16'}
 DISTANCE_FROM = {'Sirius'}
 
 
-def rows(name, folder=SRC):
-    with gzip.open(os.path.join(folder, name), 'rt', encoding='utf-8') as f:
+def rows(name):
+    with gzip.open(os.path.join(SRC, name), 'rt', encoding='utf-8') as f:
         return list(csv.DictReader(io.StringIO(f.read())))
 
 
@@ -110,12 +109,12 @@ def white_dwarf_temp(color):
 # ---- HYG: names, visual magnitudes, colors
 
 GENITIVE = {}
-with gzip.open(os.path.join(RES, 'constellations.txt.gz'), 'rt') as f:
+with gzip.open(os.path.join(SRC, 'constellations.txt.gz'), 'rt') as f:
     for line in f:
         p = line.rstrip('\n').split('\t')
         if len(p) >= 3:
             GENITIVE[p[0]] = p[2]
-with gzip.open(os.path.join(RES, 'hyg_wikipedia_links.txt.gz'), 'rt') as f:
+with gzip.open(os.path.join(SRC, 'hyg_wikipedia_links.txt.gz'), 'rt') as f:
     WIKI = dict(l.rstrip('\n').split('\t')[:2] for l in f if '\t' in l)
 
 
@@ -126,7 +125,7 @@ def gliese(s):
 
 
 HYG_HIP, HYG_GL = {}, {}
-for r in rows('hygdata_v3.csv.gz', RES):
+for r in rows('hygdata_v3.csv.gz'):
     if r['hip'] not in ('', '0'):
         HYG_HIP.setdefault(r['hip'], r)
     if gliese(r['gl']):

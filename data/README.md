@@ -12,10 +12,11 @@
 | `browndwarfs.csv.gz` | Brown dwarf spectral types | DwarfArchives, `browndwarfs.cat` at the same address |
 | `nasa-exoplanets.csv.gz` | Confirmed planets | NASA Exoplanet Archive, table `pscomppars` |
 | `mamajek-dwarfs.csv.gz` | Typical temperature and size by star type | [Eric Mamajek's table](https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt) |
+| `hygdata_v3.csv.gz` | Names, colors and visual magnitudes of brighter stars | [HYG database](https://github.com/astronexus/HYG-Database) v3, from the original site |
+| `hyg_wikipedia_links.txt.gz`, `constellations.txt.gz` | Wikipedia links and constellation names | Carried over from the original site |
 | `solar-system.json` | The Sun and its planets | Carried over from the original site |
 
-Only the columns the script uses are kept. Names, colors and visual magnitudes
-of brighter stars still come from HYG v3 in `src/main/resources`.
+Only the columns the script uses are kept, except in HYG.
 
 Choices worth knowing about:
 
