@@ -14,9 +14,11 @@ http://uncharted.bpodgursky.com/
 
 ## Data sources ##
 
-- All star data comes from the HYG database hosted [here](https://github.com/astronexus/HYG-Database).  The only stars not displayed are those with unknown coordinate or parallax data.  All other missing data is replaced via [scientifically dubious](https://github.com/bpodgursky/uncharted/blob/master/src/main/java/com/bpodgursky/uncharted/datasets/StarClassHelper.java#L47) estimates.
+- Stars and brown dwarfs come from the [20 parsec census](https://doi.org/10.3847/1538-4365/ad24e2) (Kirkpatrick et al. 2024) and, beyond that, the Fifth Catalogue of Nearby Stars. Names and colors of brighter stars come from the [HYG database](https://github.com/astronexus/HYG-Database). Objects with no measured distance are not displayed.
 
-- All exoplanet data comes from the [NASA Exoplanet catalog](http://exoplanetarchive.ipac.caltech.edu/).  Exoplanet radii, orbit distance, inclination and eccentricity are used if available, and use [arbitrary defaults](https://github.com/bpodgursky/uncharted/blob/master/src/main/java/com/bpodgursky/uncharted/datasets/catalogs/PlanetDefaults.java#L5) if not.
+- All exoplanet data comes from the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/). Planets it marks as controversial are left out. Missing values are replaced by estimates or arbitrary defaults.
+
+- [data/README.md](data/README.md) explains how to rebuild the data.
 
 - Data about our own solar system and its planets are from Wikipedia.
 

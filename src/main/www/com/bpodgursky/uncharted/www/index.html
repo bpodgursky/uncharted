@@ -19,7 +19,7 @@
   <script src="js/DynamicMarker.js"></script>
   <script src="js/TweenControls.js"></script>
   <script src="js/TooltipMarker.js"></script>
-  <script src="js/System.js"></script>
+  <script src="js/System.js?v=2026-12"></script>
   <script src="js/Shaders.js"></script>
   <script src="js/CircularQueue.js"></script>
   <script src="js/RollingAverage.js"></script>
@@ -460,6 +460,13 @@
       nameList.push(commonName);
       visibleStarsByName[commonName] = starMesh;
 
+      //  also findable by its other name, e.g. Toliman for alpha Centauri B
+      var otherName = data.identifiers.properName;
+      if (otherName && !visibleStarsByName[otherName]) {
+        nameList.push(otherName);
+        visibleStarsByName[otherName] = starMesh;
+      }
+
       if (isRender(data)) {
         visibleStars.push(starMesh);
         if (!renderedStars[starID]) {
@@ -475,7 +482,7 @@
 
     if (currentSystem == null) {
       select(starsByID[1]);
-      reassignLabel(starsByID[70667]);
+      reassignLabel(visibleStarsByName['Proxima Centauri']);
     }
     //  if we shrunk the render distance
     else if (!renderedStars[currentSystem.star.primaryId]) {
@@ -622,7 +629,8 @@
             fragmentShader: shaders.coronaFragmentShader,
             uniforms: {
               scale: {type: "f", value: 0.0}, //  will set later
-              temp: {type: "f", value: star.temperatureEstimate.value.quantity / 2}
+              //  the shader's colors fade to black at 800K; keep brown dwarfs a visible dark red
+              temp: {type: "f", value: Math.max(star.temperatureEstimate.value.quantity / 2, 1400)}
             },
             transparent: true,
             depthWrite: false,
@@ -1043,22 +1051,18 @@
 
   var loader = new THREE.FontLoader();
 
-  $.when(
-      $.ajax({
-            type: 'GET',
-            dataType: 'html',
-            url: "star_catalog",
-            data: {
-              "max_lys": 75
-            },
-            success: function (data) {
-              var dataParsed = JSON.parse(data);
-              starData = dataParsed.stars;
-              planetData = dataParsed.planets;
-            }
-          },
-          shaders.loaders())
-  ).then(function () {
+  //  star_catalog.json is the saved output of StarCatalogServlet for max_lys=75
+  $.when.apply($, [
+    $.ajax({
+      type: 'GET',
+      dataType: 'json',
+      url: "star_catalog.json?v=2026-12",
+      success: function (data) {
+        starData = data.stars;
+        planetData = data.planets;
+      }
+    })
+  ].concat(shaders.loaders())).then(function () {
     loader.load('js/font.js', function (response) {
           font = response;
           initializeobjectData();

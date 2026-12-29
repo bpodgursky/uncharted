@@ -31,12 +31,15 @@ function System(star, position, planets, lookAt) {
 
   var starData = star.objectData;
 
+  //  the shader's colors fade to black at 800K; keep brown dwarfs a visible dark red
+  var drawTemp = Math.max(starData.temperatureEstimate.value.quantity, 2000);
+
   var material = new THREE.ShaderMaterial({
     uniforms: {
       time: uniforms.time,
       scale: uniforms.scale,
-      highTemp: {type: "f", value: starData.temperatureEstimate.value.quantity},
-      lowTemp: {type: "f", value: starData.temperatureEstimate.value.quantity / 4}
+      highTemp: {type: "f", value: drawTemp},
+      lowTemp: {type: "f", value: drawTemp / 4}
     },
     vertexShader: shaders.dynamicVertexShader,
     fragmentShader: shaders.starFragmentShader,
